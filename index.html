@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figma</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+
+        <!-- desktop navbar -->
+
+        <nav id="desktop nav"
+            class="  fixed top-0 z-10 py-3  px-8 hidden md:flex items-center justify-between w-full bg-white  border border-b-gray-300  ">
+
+            <!-- figma logo -->
+
+            <svg class="h-7" xmlns="http://www.w3.org/2000/svg" width="2rem" height="3rem" fill="none"
+                viewBox="0 0 32 48" aria-label="Homepage">
+                <path fill="#00B6FF"
+                    d="M16 23.059A7.06 7.06 0 0 1 23.06 16H24a8 8 0 1 1 0 16h-.941A7.06 7.06 0 0 1 16 24.941z"></path>
+                <path fill="#24CB71" d="M0 40a8 8 0 0 1 8-8h8v8a8 8 0 1 1-16 0"></path>
+                <path fill="#FF7237" d="M16 0v16h8a8 8 0 1 0 0-16z"></path>
+                <path fill="#FF3737" d="M0 8a8 8 0 0 0 8 8h8V0H8a8 8 0 0 0-8 8"></path>
+                <path fill="#874FFF" d="M0 24a8 8 0 0 0 8 8h8V16H8a8 8 0 0 0-8 8"></path>
+            </svg>
+
+
+            <ul class="flex items-center pr-70  space-x-4 ">
+                <li>
+                    <a class="font-semibold hover:border-b border-b-black " href="#">Products</a>
+                    <a class=text-sm  href="#"><i class="fa-solid fa-chevron-down"></i></a>
+                </li>
+
+                <li>
+                    <a class="font-semibold hover:border-b border-b-black" href="#">Solutions </a>
+                    <a class=text-sm href="#"><i class="fa-solid fa-chevron-down"></i></a>
+                </li>
+
+                <li>
+                    <a class="font-semibold hover:border-b border-b-black " href="#">Community</a>
+                    <a class=text-sm  href="#"><i class="fa-solid fa-chevron-down"></i></a>
+                </li>
+
+                <li>
+                    <a class="font-semibold hover:border-b border-b-black" href="#">Resources</a>
+                    <a class="text-sm" href="#"><i class="fa-solid fa-chevron-down"></i></a>
+                </li>
+
+                <li>
+                    <a class="font-semibold hover:border-b border-b-black" href="#">Pricing</a>
+                </li>
+            </ul>
+
+            <ul class="flex space-x-4 items-center font-semibold ">
+                <li>
+                    <a class="cursor-pointer" href="#">Log in </a>
+                </li>
+
+                <li>
+                    <button class=" cursor-pointer border border-gray-300 hover:border-black rounded-md py-3 px-4 ">Contact sales <i
+                            class="fa-solid fa-arrow-right-long"></i> </button>
+                </li>
+
+                <li>
+                    <button class=" hover:bg-gray-700 cursor-pointer py-3 px-4 bg-black text-white rounded-md">Get started for free <i
+                            class="fa-solid fa-arrow-right-long"></i></button>
+                </li>
+            </ul>
+        </nav>
+
+
+        <!-- mobile navbar -->
+
+
+        <nav class="  fixed top-0 z-10 py-3  px-6 md:hidden flex items-center justify-between w-full bg-white  border border-b-gray-300">
+
+
+            <!-- figma logo -->
+
+            <svg class="h-12" xmlns="http://www.w3.org/2000/svg" width="2rem" height="3rem" fill="none"
+                viewBox="0 0 32 48" aria-label="Homepage">
+                <path fill="#00B6FF"
+                    d="M16 23.059A7.06 7.06 0 0 1 23.06 16H24a8 8 0 1 1 0 16h-.941A7.06 7.06 0 0 1 16 24.941z"></path>
+                <path fill="#24CB71" d="M0 40a8 8 0 0 1 8-8h8v8a8 8 0 1 1-16 0"></path>
+                <path fill="#FF7237" d="M16 0v16h8a8 8 0 1 0 0-16z"></path>
+                <path fill="#FF3737" d="M0 8a8 8 0 0 0 8 8h8V0H8a8 8 0 0 0-8 8"></path>
+                <path fill="#874FFF" d="M0 24a8 8 0 0 0 8 8h8V16H8a8 8 0 0 0-8 8"></path>
+            </svg>
+
+            <ul class="flex items-center space-x-4">
+                <li>
+                    <button class="py-3 px-4 bg-black text-white rounded-md cursor-pointer hover:bg-gray-700">Get started for free <i
+                            class="fa-solid fa-arrow-right-long"></i></button>
+                </li>
+
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                        <path fill="currentColor" fill-rule="evenodd" d="M20 16H4v-1h16zM20 9H4V8h16z"
+                            clip-rule="evenodd"></path>
+                    </svg>
+                </li>
+
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- hero sectiom -->
+
+    <section class="p-8">
+
+        <div class=" grid grid-cols-1 md:grid-cols-3 gap-3">
+            <div class=" hidden md:flex items-center pt-20">
+                <h1 class=" text-2xl font-semibold md:text-5xl ">The<br>intelligent<br>
+                    canvas for<br>infinite<br>creativity</h1>
+            </div>
+
+            <div class=" flex md:hidden items-center pt-20">
+                <h1 class=" mb-4 text-4xl font-semibold md:text-5xl ">The intelligent
+                    canvas for <br> infinite creativity
+            </div>
+
+            <!-- animation -->
+
+            <div data-aos="fade-down" class="pt-15"  >
+                <video width="100%" height="100%" autoplay loop muted>
+                    <source src="./assets/18069786-uhd_2160_3840_30fps.mp4" type="video/mp4" />
+                </video>
+            </div>
+
+            <div class=" hidden  md:flex items-center pl-45 pt-40">
+                <button class="cursor-pointer hover:bg-gray-900 px-5 py-5 bg-black text-white font-semibold text-3xl rounded-2xl">Get started</button>
+            </div>
+
+            <div class="  md:hidden text-center flex items-center pl-30  pt-10">
+                <button class=" hover:bg-gray-900 cursor-pointer px-5 py-5 bg-black text-white font-semibold text-3xl rounded-2xl">Get started</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- secound section -->
+
+
+    <section class="p-8">
+
+        <div class=" text-left  text-2xl md:text-3xl font-semiblod md:text-center pt-20">
+            <h1>One workspace for your entire product development process.</h1>
+            <h1 class="text-red-500">Made so your whole team can go from WIP to ship, together.</h1>
+        </div>
+
+
+        <div data-aos="fade-up" class="pt-10 px-20 hidden md:flex">
+            <video width="100%" height="80%" autoplay loop muted>
+                <source src="./assets/18069232-uhd_3840_2160_24fps.mp4" type="video/mp4" />
+            </video>
+        </div>
+
+
+        <div data-aos="fade-up" class="pt-10 md:hidden ">
+            <video width="100%" height="50%" autoplay loop muted>
+                <source src="./assets/18069232-uhd_3840_2160_24fps.mp4" type="video/mp4" />
+            </video>
+        </div>
+
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-2 pb-20">
+            <div class=" pl-0 md:pl-20 mt-10 ">
+                <svg class="   mb-5" xmlns="http://www.w3.org/2000/svg" width="17" height="24" fill="none"
+                    viewBox="0 0 24 24" class="fig-1xt3gp" aria-hidden="true">
+                    <g clip-path="url(#a)">
+                        <rect width="24" height="24" fill="currentColor" rx="12"></rect>
+                    </g>
+                    <defs>
+                        <clipPath id="a">
+                            <path fill="#fff" d="M0 0h24v24H0z"></path>
+                        </clipPath>
+                    </defs>
+                </svg>
+                <h1 class="">Design anything you can imagine</h1>
+                <h1 class="text-red-500 mb-5">Turn your ideas into apps, websites, and products.</h1>
+                <a class="border-b border-b-black" class="" href="#">Explore design tools <i class="fa-solid fa-arrow-right-long"></i></a>
+
+            </div>
+
+            <div class=" mt-10 ">
+                <svg class="mb-5" xmlns="http://www.w3.org/2000/svg" width="17" height="24" fill="none"
+                    viewBox="0 0 24 24" class="fig-1xt3gp" aria-hidden="true">
+                    <g clip-path="url(#a)">
+                        <path fill="currentColor"
+                            d="M19.763 0C22.103 0 24 1.953 24 4.362a4.38 4.38 0 0 1-2.188 3.819A4.38 4.38 0 0 1 24 12a4.38 4.38 0 0 1-2.189 3.819A4.38 4.38 0 0 1 24 19.638C24 22.048 22.103 24 19.763 24c-1.735 0-3.226-1.073-3.882-2.61C15.226 22.928 13.734 24 12 24c-1.735 0-3.226-1.073-3.881-2.609-.656 1.536-2.147 2.61-3.882 2.61C1.897 24 0 22.046 0 19.637c0-1.644.884-3.076 2.188-3.819A4.38 4.38 0 0 1 0 12c0-1.644.883-3.075 2.188-3.819A4.38 4.38 0 0 1 0 4.362C0 1.953 1.897 0 4.237 0 5.972 0 7.463 1.073 8.12 2.609 8.774 1.073 10.265 0 11.999 0c1.735 0 3.226 1.073 3.882 2.61C16.537 1.072 18.028 0 19.763 0">
+                        </path>
+                    </g>
+                    <defs>
+                        <clipPath id="a">
+                            <path fill="#fff" d="M0 0h24v24H0z"></path>
+                        </clipPath>
+                    </defs>
+                </svg>
+                <h1 class="">Build with intention</h1>
+                <h1 class="text-red-500 mb-5">Dev tools that take you all the way to production.</h1>
+                <a class="border-b border-b-black" href="#">Explore design tools <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ai video section -->
+
+    <section class="p-8 mb-15">
+        <div class="">
+            <h1 class=" md:pr-23 flex items-center justify-center text-2xl md:text-3xl font-semiblod">Move fast in the right
+                direction on an AI-native canvas.</h1>
+            <h1 class=" flex items-center justify-center text-2xl md:text-3xl text-red-500 font-semiblod">Teammates and
+                AI agents work in the same space
+                with shared<br>context. Generate new design directions, refine, and align—<br>together.</h1>
+        </div>
+
+        <div class="mt-10">
+            <video data-aos="fade-down"  width="100%" height="50%" autoplay loop muted>
+                <source src="./assets/15283011_1920_1080_60fps.mp4" type="video/mp4" />
+            </video>
+        </div>
+    </section>
+
+
+    <!-- photo and videio grid section -->
+
+    <section class="py-8 px-0 pb-20">
+
+        <div class="relative pl-8 pr-4">
+            <h1 class="text-2xl md:text-3xl font-semiblod">Powerfully expressive. Incredibly precise.</h1>
+            <h1 class=" mb-5 text-2xl md:text-3xl font-semiblod text-red-500">Every technical tool you need to dial in
+                the details.</h1>
+            <a class=" absolute-none md:absolute right-8 bottom-1 border-b border-b-black " href="#">Explore Figma Design <i
+                    class="fa-solid fa-arrow-right-long"></i></a>
+        </div>
+
+
+        <div class="grid  grid-cols-2  md:grid-cols-4 grid-rows-3 gap-3 my-12 ">
+
+
+
+            <div data-aos="fade-up" >
+                <img src="./assets/i1.avif" alt="">
+            </div>
+
+
+            <div data-aos="fade-down" >
+                <img src="./assets/i5.avif" alt="">
+            </div>
+
+            <div data-aos="fade-up" >
+                <img src="./assets/i6.avif" alt="">
+            </div>
+
+            <div data-aos="fade-down" >
+                <img src="./assets/i7.avif" alt="">
+            </div>
+
+            <div data-aos="fade-up" >
+                <img src="./assets/i3.avif" alt="">
+            </div>
+
+            <div data-aos="fade-down" >
+                <img src="./assets/i4.avif" alt="">
+            </div>
+
+            <div data-aos="fade-up" >
+                <img src="./assets/i8.jpeg" alt="">
+            </div>
+
+            <div data-aos="fade-down" >
+                <img src="./assets/i10.jpeg" alt="">
+            </div>
+
+            <div data-aos="fade-up" >
+                <img class="h-100 w-90" src="./assets/pexels-cottonbro-5082577.jpg" alt="">
+            </div>
+
+            <div data-aos="fade-down" >
+                <img class="h-100 w-90" src="./assets/pexels-ertan-kaaydemir-106382-29824592.jpg" alt="">
+            </div>
+
+            <div data-aos="fade-up" >
+                <img class="h-100 w-90" src="./assets/pexels-peaky-29459444.jpg" alt="">
+            </div>
+
+            <div data-aos="fade-down" >
+                <img class="h-100 w-90" src="./assets/pexels-sunnyxtine-35915823.jpg" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- center -->
+
+    <section class="p-8">
+
+        <div>
+            <h1 class=" flex items-center justify-center md:pr-43 font-semiblod text-2xl md:text-3xl">Start with design context.
+                Build with consistency.</h1>
+            <h1 class=" flex items-center justify-center font-semiblod text-2xl md:text-3xl text-red-500 mb-10">Your
+                context, codebase, and agents stay connected so what you<br>design is what gets shipped.</h1>
+        </div>
+
+
+        <div>
+            <video data-aos="fade-up" class="mb-3" width="100%" height="50%" autoplay loop muted>
+                <source src="./assets/new.mp4" type="video/mp4" />
+            </video>
+
+
+            <a class="border-b border-b-black" href="#">Explore Figma Make  <i
+                class="fa-solid fa-arrow-right-long"></i></a>
+        </div>
+    </section>
+
+
+    <!-- profile -->
+
+    <section class="py-8 px-2">
+
+        <div class="font-blod text-4xl mb-10 pt-10 ml-6">
+            <h1> The products you love are designed in Figma </h1>
+        </div>
+
+        <div class="font-blod text-4xl border-l border-l-gray-300 ml-5">
+        <h1 class="ml-6">"Everyone is able to influence, inspire, and <br> give input without ever leaving the design <br> file. That creates a really transparent, open, <br> and honest process throughout the whole <br> project."</h1>
+        </div>
+
+       <div class=" mt-10 ml-5 border-l border-l-gray-300 relative">
+        <img class="rounded-full ml-7" src="<img aria-hidden="true" class="fig-n9qayz" width="48" height="48" loading="lazy" alt="headshot of Francisco" srcset="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.5 24w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.75 36w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format 48w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=1.5 72w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=2 96w" src="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;h=48&amp;q=75&amp;fit=max&amp;auto=format">
+        <h1 class=" absolute bottom-6 left-25 font-semiblod  ">Francisco Seiz</h1>
+        <h1 class="absolute top-7 left-25 text-red-500">Senior Design Director, Code and Theory</h1>
+       </div>
+
+       <div class=" relative pb-10 ">
+        <div class="ml-5 mt-8  absolute md:left-250 md:bottom-30 border-l border-l-gray-300">
+        <h1 class="font-blod text-8xl my-8 ml-10">95%</h1>
+        <h1 class="text-red-500 ml-10">95% of the Fortune 500 uses Figma</h1>
+        <h1 class="ml-4 mt-4 text-red-500">Based on data from March 2025.</h1>
+        </div>
+       </div>
+    </section>
+
+    <!-- button section -->
+
+    <section class="p-8">
+        <div class="">
+            <h1 class="text-center font-blod text-3xl md:text-5xl mt-50 mb-20 ">Ideas no longer have to wait their turn</h1>
+             <button class=" cursor-pointer border-b-gray-300 h-30 text-5xl bg-black text-white mb-15 font-blod hover:rounded-full hover:bg-gray-900 rounded-xl w-[100%]">Get started</button>
+        </div>
+    </section>
+
+
+   <!-- last section -->
+
+    <section class="p-8">
+
+        <div class="">
+            <h1 class="font-blod text-3xl md:text-4xl">Explore what you can do in Figma.</h1>
+            <h1 class="text-red-500 font-blod text-3xl md:text-4xl mb-5">Browse resources made by the community.</h1>
+            <span class=" flex items-center justify-between">
+            <a class=" md:text-xl border-b border-b-black" href="#">Browse all templates  <i
+                class="fa-solid fa-arrow-right-long"></i></a>
+
+                <a class="md:text-xl" href="#">1  of 10   <i class="fa-regular fa-circle-left"></i>       <i class="fa-regular fa-circle-right"></i></a>
+            </span>
+        </div>
+
+
+
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10 pb-10">
+
+            <div data-aos="flip-right" >
+                <img class="mb-2" src="./assets/f1.avif" alt="">
+                <a class="border-b border-b-black" href="#">  UI kits  <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div data-aos="flip-left" >
+                <img class="mb-2" src="./assets/f2.avif" alt="">
+                <a  class="border-b border-b-black" href="#"> Websites <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div data-aos="flip-left" >
+                <img class="mb-2" src="./assets/f3.avif" alt="">
+                <a  class="border-b border-b-black" href="#">  Social media <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div data-aos="flip-right" >
+                <img class="mb-2" src="./assets/f4.avif" alt="">
+                <a  class="border-b border-b-black" href="#"> portfolios <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+
+
+    <section class="p-8 bg-black text-white ">
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-3">
+
+            <div>
+                <h1 class="text-5xl font-blod mb-10 mt-10">Figma</h1>
+                <span class="space-x-2 text-2xl">
+                    <button><i class="fa-brands fa-x-twitter"></i></button>
+                    <button><i class="fa-brands fa-youtube"></i></button>
+                    <button><i class="fa-brands fa-instagram"></i></button>
+                    <button><i class="fa-brands fa-facebook"></i></button>
+                </span>
+
+            </div>
+
+                <div class="my-3">
+                    <h1 class="uppercase mt-12 text-pink-200 font-semiblod mb-3 ">product</h1>
+                    <p class="mb-2" >Figma Design</p>
+                    <p class="mb-2" >Figma Make</p>
+                    <p class="mb-2" >Figma Weave</p>
+                    <p class="mb-2" >Dev Mode</p>
+                    <p class="mb-2" >Figma MotionNew</p>
+                    <p class="mb-2" >FigJam</p>
+                    <p class="mb-2" >Figma Slides</p>
+                    <p class="mb-2" >Figma Draw</p>
+                    <p class="mb-2" >Figma Sites</p>
+                    <p class="mb-2" >Figma Buzz</p>
+                    <p class="mb-2" >Design and explore</p>
+                    <p class="mb-2" >Build and ship products</p>
+                    <p class="mb-2" >Build and ship products</p>
+                    <p class="mb-2" >AI workflows</p>
+                    <p class="mb-2" >Release notes</p>
+                    <p class="mb-2" >Downloads</p>
+
+
+
+                   <div class="mt-5 mb-3">
+                    <h1 class="uppercase mt-12 text-pink-200 font-semiblod mb-3">Plans</h1>
+                    <p class="mb-2" >Pricing</p>
+                    <p class="mb-2" >Enterprise</p>
+                    <p class="mb-2" >Organization</p>
+                    <p class="mb-2" >Professional</p>
+                   </div>
+                </div>
+
+                <div class="my-3">
+                    <h1 class="uppercase mt-12 text-pink-200 font-semiblod mb-3">Use cases</h1>
+                        <p class="mb-2" >UI design</p>
+                        <p class="mb-2" >UX design</p>
+                        <p class="mb-2" >Wireframing</p>
+                        <p class="mb-2" >Diagramming</p>
+                        <p class="mb-2" >Prototyping</p>
+                        <p class="mb-2" >Brainstorming</p>
+                        <p class="mb-2" >Presentation Maker</p>
+                        <p class="mb-2" >Presentation Maker</p>
+                        <p class="mb-2" >Online whiteboard</p>
+                        <p class="mb-2" >Agile</p>
+                        <p class="mb-2" >Strategic planning</p>
+                        <p class="mb-2" >Mind mapping</p>
+                </div>    
+                
+                <div class="my-3">
+                    <h1 class="uppercase mt-12 text-pink-200 font-semiblod mb-3">Resources</h1>
+                    <p class="pb-2" >Blog</p>
+                    <p class="pb-2" >Best practices</p>
+                    <p class="pb-2" >Gradient Library</p>
+                    <p class="pb-2" >Gradient Generator</p>
+                    <p class="pb-2" >GIF maker</p>
+                    <p class="pb-2" >Color wheel</p>
+                    <p class="pb-2" >Colors</p>
+                    <p class="pb-2" >Color picker</p>
+                    <p class="pb-2" >Font Library</p>
+                    <p class="pb-2" >Templates</p>
+                    <p class="pb-2" >Developers</p>
+                    <p class="pb-2" >Integrations</p>
+                    <p class="pb-2" >Affiliate program</p>
+                    <p class="pb-2" >Resource library</p>
+                    <p class="pb-2" >Reports and insights</p>
+                    <p class="pb-2" > Support</p>
+                    <p class="pb-2" >Status</p>
+                    <p class="pb-2" >Legal and privacy</p>
+                    <p class="pb-2" > Modern slavery statement</p>
+                    <p class="pb-2" > Climate disclosure statement</p>
+                    <p class="pb-2" > Company</p>
+                    <p class="pb-2" >Careers</p>
+                    <p class="pb-2" >Newsroom</p>
+                    <p class="pb-2" >Cookie settings</p>
+                    <p class="pb-2" >Events</p>
+                </div>
+
+
+                <div class="my-3">
+                    <h1 class="uppercase mt-12 text-pink-200 font-semiblod mb-3">Company</h1>
+                    <p class="pb-2" >Events</p>
+                    <p class="pb-2" >Customers</p>
+                    <p class="pb-2" >Careers</p>
+                    <p class="pb-2" >Newsroom</p>
+                </div>
+
+
+
+
+         
+                <div class="mt-10 mb-20">
+                    <span class="space-x-6">
+                        <a class="border-b border-b-white" href="#">Cookie settings</a>
+                        <button class="cursor-pointer"> <i class="fa-solid fa-globe"></i>    English     <i class="fa-solid fa-angle-down"></i>   </button>
+                    </span>
+
+                </div>
+
+
+
+        </div>
+
+    </section>
+    <script src="https://kit.fontawesome.com/ec765b60f2.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
+
+
+
+
